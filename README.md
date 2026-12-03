@@ -203,7 +203,7 @@ Open the local frontend URL displayed in your terminal.
 
 ## 👩‍💻 Developed By
 
-**Priya Singh**
+**Priya Singh, Preet Bhagat and Riddhima Dwivedi**
 
 Computer Science and Engineering Student
 
