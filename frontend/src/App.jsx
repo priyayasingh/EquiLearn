@@ -9,7 +9,7 @@ import AccessibilityGuide from './components/AccessibilityGuide'
 import { EquiLearnLogo } from './assets/illustrations'
 
 // API Base URL - works directly with Flask on 5000 or via Vite proxy
-const API_BASE = 'http://127.0.0.1:5000'
+const API_BASE = 'https://equilearn-p0dn.onrender.com'
 
 export default function App() {
   const [activeTab, setActiveTab] = useState('dashboard')
