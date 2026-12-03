@@ -1,93 +1,220 @@
-# EquiLearn – Inclusive Learning Content Tool
+# 🎓 EquiLearn – Inclusive Learning Content Tool
 
-> **A premium, modern EdTech web platform that transforms textbooks, lecture slides, and study notes into neurodivergent-friendly, universally accessible learning views with verified content preservation.**
+<div align="center">
 
-EquiLearn blends the playful engagement of **Duolingo**, the clean clarity of **Khan Academy**, and the refined elegance of **modern SaaS dashboards** into an educational product for learners of all ages: young children, school/college students, educators, and lifelong adult learners.
+### Making Learning Accessible to Everyone.
 
----
+An inclusive learning platform that transforms educational documents into personalized, accessible learning experiences.
 
-## 🎨 Premium EdTech Design System
+[🌐 Live Demo](https://equi-learn-three.vercel.app)
 
-- **Primary Brand**: Royal Lavender (`#7866A8`), Soft Lilac (`#EAE4F5`), Warm Ivory (`#FAF8F4`), Pure White (`#FFFFFF`).
-- **Pastel Accents**: Dusty Rose (`#DABCCB`), Muted Sage (`#B9C9BC`), Soft Sky Blue (`#DCEAF5`), Pastel Yellow (`#F4E5B9`).
-- **Typography**: Charcoal (`#353342`), Muted Grey (`#777484`) with **Lexend** (evidence-based readability) & **Plus Jakarta Sans**.
-- **11 Bespoke Vector Illustrations**: Every major feature card, mode, and workflow has its own dedicated vector artwork stored locally in `frontend/src/assets/illustrations/` (100% offline, crisp on Retina displays, zero external CDN dependencies).
+</div>
 
 ---
 
-## 🌟 Key Features & Visual Innovations
+## 🌟 About the Project
 
-1. **Dashboard & Learning Momentum**:
-   - Distinctive EquiLearn brand emblem (open book with lavender leaf of growth).
-   - Inspiring welcome hero with `DashboardHeroIllustration`.
-   - Real-time KPI momentum cards (*Documents Studied*, *Quizzes Completed*, *Average Mastery %*, *Learning Streak*, *Focus Time*).
-   - Illustrated feature showcase cards with direct navigation.
-   - Recent study history & quiz attempts persisted locally in SQLite.
+EquiLearn is an inclusive learning platform designed to make educational content accessible to learners with different learning needs.
 
-2. **Digital Reading Room**:
-   - Digital library atmosphere with distraction-free layout.
-   - Attractive drag-and-drop file upload with `UploadIllustration` supporting **PDF**, **DOCX**, and **TXT**.
-   - One-click instant sample lessons (*Photosynthesis*, *Renewable Energy*, *Internet Protocols*).
-   - Document metadata chips, estimated reading time, and reading progress indicators.
+It transforms textbooks, lecture notes, and study materials into accessible reading experiences through specialized learning modes, interactive quizzes, keyword assistance, and learning progress tracking.
 
-3. **Four Tailored Accessibility Modes**:
-   - **📘 Dyslexia-Friendly** (`DyslexiaIllustration`): Weighted Lexend typography, comfortable letter/line spacing, warm tint overlays (Cream, Yellow, Mint, Rose), and a line-tracking **Reading Ruler Guide**.
-   - **🎯 ADHD-Friendly** (`AdhdIllustration`): Bite-sized focus blocks, **Bionic Reading** fixation cues, completion checkmarks, and an integrated **5-minute study sprint timer**.
-   - **👁️ Low-Vision Mode** (`LowVisionIllustration`): WCAG AAA high-contrast themes (*Yellow on Black*, *Amber on Deep Navy*, *Inverted*), scalable font magnification up to 32px, and native **Text-to-Speech** narration with speed controls.
-   - **💡 Plain Language Mode** (`PlainLanguageIllustration`): 100+ formal word substitutions to everyday synonyms, active-voice transformations, key takeaway summaries, and a **Side-by-Side Comparison** with the original text.
+The platform focuses on making education more inclusive, understandable, and engaging.
 
-4. **Fact & Content Preservation Audit**:
-   - Verifies that numbers, dates, percentages, formulas, and named entities from the source document are retained in every view, calculating a real-time preservation score.
+## ✨ Key Features
 
-5. **Conceptual Keywords & Study Glossary**:
-   - Illustrated header with `KeywordsIllustration`.
-   - Extracted key terms with frequency tags and contextual defining sentences from the document.
-   - Searchable and filterable by category (*Core Theme*, *Key Concept*, *Important Term*).
+### 📚 1. Digital Reading Room
+- Upload PDF, DOCX, and TXT documents.
+- Drag-and-drop document upload.
+- Sample lessons for quick demonstrations.
+- Reading time and document progress indicators.
 
-6. **Interactive Comprehension Quiz & Celebratory Feedback**:
-   - Illustrated quiz intro with `QuizIllustration`.
-   - Questions generated dynamically from the document (Multiple Choice, True/False, and Cloze fill-in-the-blank).
-   - Score triumph card with circular percentage meter, performance badge (*Mastery Achieved*), and question-by-question breakdown with source sentence citations.
+### 🧠 2. Four Accessibility Modes
+
+| Mode | Features |
+|---|---|
+| 📘 Dyslexia-Friendly | Readable typography, spacing and reading ruler |
+| 🎯 ADHD-Friendly | Bite-sized content, focus blocks and study timer |
+| 👁️ Low-Vision | High contrast, adjustable text and text-to-speech |
+| 💡 Plain Language | Simplified vocabulary and easier explanations |
+
+### 🔍 3. Keyword Assistance
+- Extract important keywords from documents.
+- Identify core themes and concepts.
+- View contextual definitions.
+- Search and filter extracted terms.
+
+### 📝 4. Interactive Quiz Generation
+- Generate questions from uploaded documents.
+- Multiple-choice questions.
+- True/False questions.
+- Fill-in-the-blank questions.
+- Instant feedback and performance scores.
+
+### 📊 5. Learning Dashboard
+- Track documents studied.
+- Monitor quiz performance.
+- View learning progress.
+- Track learning streaks and study activity.
+
+### 🔐 6. Content Preservation
+- Check whether important numbers and dates are preserved.
+- Maintain formulas and named entities.
+- Calculate content preservation scores.
 
 ---
 
 ## 🛠️ Technology Stack
 
-- **Frontend**: React 18, Vite, Lucide React, Custom SVG Illustration System, Responsive CSS with Reduced-Motion Support.
-- **Backend**: Python 3.13 / 3.14 Compatible Flask REST API with CORS.
-- **Document Extraction**: `pypdf>=5.0.0` (PDF) and `python-docx>=1.1.2` (Word). **Zero PyMuPDF.**
-- **Database**: SQLite (`backend/equilearn.db`) storing sessions, quiz attempts, and user streaks.
-- **Privacy**: 100% offline-first. No external paid APIs or third-party cloud data transmission.
+| Component | Technologies |
+|---|---|
+| Frontend | React 18, JavaScript |
+| Build Tool | Vite |
+| Backend | Python, Flask |
+| Database | SQLite |
+| Document Processing | PyPDF, python-docx |
+| API Communication | REST API, Flask-CORS |
+| Version Control | Git, GitHub |
+| Frontend Deployment | Vercel |
+| Backend Deployment | Render |
 
 ---
 
-## 🚀 How to Run in Windows PowerShell
+## 🏗️ Project Architecture
 
-Open **two separate Windows PowerShell terminal windows**:
+```text
+                 USER
+                   |
+                   v
+          REACT FRONTEND
+              (Vercel)
+                   |
+                   v
+             REST API
+                   |
+                   v
+           FLASK BACKEND
+              (Render)
+                   |
+          +--------+--------+
+          |        |        |
+          v        v        v
+       Document  Learning  Quiz
+      Processing   Modes   Engine
+          |        |        |
+          +--------+--------+
+                   |
+                   v
+              SQLITE DB
+                   |
+                   v
+          LEARNING DASHBOARD
+```
 
-### Terminal 1: Start the Backend (Flask API)
+---
+
+## 📸 Application Screenshots
+
+Add screenshots of your actual application here.
+
+| Application Section | Screenshot |
+|---|---|
+| Dashboard | `screenshots/dashboard.png` |
+| Document Upload | `screenshots/upload.png` |
+| Accessibility Modes | `screenshots/learning-modes.png` |
+| Quiz Interface | `screenshots/quiz.png` |
+| Learning Progress | `screenshots/progress.png` |
+
+---
+
+## 🚀 Live Deployment
+
+**Frontend:** [EquiLearn – Live Website](https://equi-learn-three.vercel.app)
+
+**Backend:** [EquiLearn API](https://equilearn-p0dn.onrender.com/api/health)
+
+---
+
+## 💻 Run Locally
+
+### Prerequisites
+
+- Python 3.10 or later
+- Node.js and npm
+- Git
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/priyayasingh/EquiLearn.git
+```
+
+```bash
+cd EquiLearn
+```
+
+### 2. Set Up the Backend
+
 ```powershell
 cd backend
+python -m venv .venv
 .venv\Scripts\activate
+pip install -r requirements.txt
 python app.py
 ```
-*(Runs on **`http://127.0.0.1:5000`**)*
 
----
+The backend runs at:
 
-### Terminal 2: Start the Frontend (React + Vite)
+`http://127.0.0.1:5000`
+
+### 3. Set Up the Frontend
+
+Open another terminal:
+
 ```powershell
 cd frontend
+npm install
 npm run dev
 ```
-*(Open **`http://localhost:5173`** in your browser)*
+
+Open the local frontend URL displayed in your terminal.
 
 ---
 
-## 🧪 Verification & Demonstration
+## 🎯 Project Objectives
 
-To run the complete automated test battery:
-```powershell
-backend\.venv\Scripts\python.exe verify_all.py
-```
-*Tests server health, SQLite database, PDF/DOCX/TXT extraction, 4 modes, keywords, quiz scoring, and dashboard analytics.*
+- Make educational content more accessible.
+- Support learners with different reading preferences.
+- Improve comprehension through simplified learning modes.
+- Encourage active learning through interactive quizzes.
+- Help learners monitor their study progress.
+
+---
+
+## 🔮 Future Enhancements
+
+- AI-powered personalized explanations.
+- Support for additional Indian languages.
+- Voice-based learning assistance.
+- More interactive learning activities.
+- Advanced learning analytics.
+- Expanded accessibility features.
+
+---
+
+## 👩‍💻 Developed By
+
+**Priya Singh**
+
+Computer Science and Engineering Student
+
+Built with ❤️ to make learning more inclusive.
+
+---
+
+<div align="center">
+
+### 💜 EquiLearn
+
+**Learn Without Limits. Learn Without Barriers.**
+
+</div>
