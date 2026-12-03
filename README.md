@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.png" width="100%" alt="EquiLearn Banner">
+  <img src="assets/EquiLearn_%20Learning%20Without%20Barriers.png" width="100%" alt="EquiLearn Banner">
 </div>  
 
 # 🎓 EquiLearn – Inclusive Learning Content Tool
