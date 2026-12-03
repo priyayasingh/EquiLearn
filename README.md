@@ -1,4 +1,7 @@
 # 🎓 EquiLearn – Inclusive Learning Content Tool
+<div align="center">
+  <img src="assets/banner.png" width="100%" alt="EquiLearn Banner">
+</div>
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
